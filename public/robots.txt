@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://indrajithbandara.github.io/indrajithbandara-portfolio-v2/sitemap.xml
