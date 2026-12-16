@@ -1,0 +1,41 @@
+name: Feed validation
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  feeds:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Feed unit tests
+        run: npm run test:feeds
+
+      - name: Generate feeds
+        run: npm run feeds:generate
+
+      - name: Validate feeds (fails the build on malformed mandatory feeds)
+        run: npm run feeds:validate
+
+      - name: Type check
+        run: npm run lint
+
+      - name: Build (regenerates and re-validates feeds in dist)
+        run: npm run build
