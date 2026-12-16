@@ -1,0 +1,65 @@
+{
+  "generatedFrom": "content/publications.json",
+  "siteUrl": "https://indrajithbandara.github.io",
+  "totalEntries": 8,
+  "feeds": [
+    {
+      "path": "/rss.xml",
+      "format": "RSS 2.0",
+      "scope": "All updates",
+      "count": 8,
+      "updated": "2026-07-03T00:00:00Z"
+    },
+    {
+      "path": "/atom.xml",
+      "format": "Atom 1.0",
+      "scope": "All updates",
+      "count": 8,
+      "updated": "2026-07-03T00:00:00Z"
+    },
+    {
+      "path": "/feed.json",
+      "format": "JSON Feed 1.1",
+      "scope": "All updates",
+      "count": 8,
+      "updated": "2026-07-03T00:00:00Z"
+    },
+    {
+      "path": "/feeds/projects.xml",
+      "format": "RSS 2.0",
+      "scope": "projects",
+      "count": 8,
+      "updated": "2026-07-03T00:00:00Z"
+    },
+    {
+      "path": "/feeds/technology.xml",
+      "format": "RSS 2.0",
+      "scope": "technology",
+      "count": 8,
+      "updated": "2026-07-03T00:00:00Z"
+    },
+    {
+      "path": "/feeds/en.xml",
+      "format": "RSS 2.0",
+      "scope": "language:en",
+      "count": 8,
+      "updated": "2026-07-03T00:00:00Z"
+    },
+    {
+      "path": "/feeds/index.html",
+      "format": "HTML",
+      "scope": "subscription center",
+      "count": 8,
+      "updated": "2026-07-03T00:00:00Z"
+    }
+  ],
+  "skipped": [
+    "/feeds/blog.xml (no published blog content)",
+    "/feeds/research.xml (no published research content)",
+    "/feeds/books.xml (no published books content)",
+    "/feeds/transparency.xml (no published transparency content)",
+    "/feeds/changelog.xml (no published changelog content)",
+    "/feeds/si.xml (no published content in 'si')",
+    "/feeds/ta.xml (no published content in 'ta')"
+  ]
+}

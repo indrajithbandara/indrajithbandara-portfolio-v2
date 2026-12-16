@@ -1,0 +1,176 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Indrajith Bandara",
+  "home_page_url": "https://indrajithbandara.github.io/",
+  "feed_url": "https://indrajithbandara.github.io/feed.json",
+  "description": "Cybersecurity, networking, cloud computing and open source education — projects and publications by Indrajith Bandara.",
+  "language": "en",
+  "authors": [
+    {
+      "name": "Indrajith Bandara",
+      "url": "https://indrajithbandara.github.io/"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://indrajithbandara.github.io/#project-cybersecurity-dashboard",
+      "url": "https://indrajithbandara.github.io/#projects",
+      "title": "Cybersecurity Dashboard",
+      "date_published": "2026-07-03T00:00:00Z",
+      "authors": [
+        {
+          "name": "Indrajith Bandara"
+        }
+      ],
+      "tags": [
+        "projects",
+        "technology"
+      ],
+      "summary": "A real-time dashboard visualising network threats, login anomalies, and system health metrics.",
+      "language": "en",
+      "_academic": {
+        "type": "project"
+      }
+    },
+    {
+      "id": "https://indrajithbandara.github.io/#project-github-portfolio",
+      "url": "https://indrajithbandara.github.io/#projects",
+      "title": "GitHub Portfolio",
+      "date_published": "2026-07-03T00:00:00Z",
+      "authors": [
+        {
+          "name": "Indrajith Bandara"
+        }
+      ],
+      "tags": [
+        "projects",
+        "technology"
+      ],
+      "summary": "This very site — a hand-built, framework-free portfolio focused on performance and accessibility.",
+      "language": "en",
+      "_academic": {
+        "type": "project"
+      }
+    },
+    {
+      "id": "https://indrajithbandara.github.io/#project-linux-utilities",
+      "url": "https://indrajithbandara.github.io/#projects",
+      "title": "Linux Utilities",
+      "date_published": "2026-07-03T00:00:00Z",
+      "authors": [
+        {
+          "name": "Indrajith Bandara"
+        }
+      ],
+      "tags": [
+        "projects",
+        "technology"
+      ],
+      "summary": "A collection of shell scripts for system hardening, log auditing, and routine sysadmin tasks.",
+      "language": "en",
+      "_academic": {
+        "type": "project"
+      }
+    },
+    {
+      "id": "https://indrajithbandara.github.io/#project-network-tools",
+      "url": "https://indrajithbandara.github.io/#projects",
+      "title": "Network Tools",
+      "date_published": "2026-07-03T00:00:00Z",
+      "authors": [
+        {
+          "name": "Indrajith Bandara"
+        }
+      ],
+      "tags": [
+        "projects",
+        "technology"
+      ],
+      "summary": "A CLI toolkit bundling ping sweeps, port scans, and subnet calculators for everyday network admin.",
+      "language": "en",
+      "_academic": {
+        "type": "project"
+      }
+    },
+    {
+      "id": "https://indrajithbandara.github.io/#project-origo-mail",
+      "url": "https://indrajithbandara.github.io/#projects",
+      "title": "Origo Mail",
+      "date_published": "2026-07-03T00:00:00Z",
+      "authors": [
+        {
+          "name": "Indrajith Bandara"
+        }
+      ],
+      "tags": [
+        "projects",
+        "technology"
+      ],
+      "summary": "A lightweight, privacy-first webmail client built with a focus on clean UX and minimal data retention.",
+      "language": "en",
+      "_academic": {
+        "type": "project"
+      }
+    },
+    {
+      "id": "https://indrajithbandara.github.io/#project-password-generator",
+      "url": "https://indrajithbandara.github.io/#projects",
+      "title": "Password Generator",
+      "date_published": "2026-07-03T00:00:00Z",
+      "authors": [
+        {
+          "name": "Indrajith Bandara"
+        }
+      ],
+      "tags": [
+        "projects",
+        "technology"
+      ],
+      "summary": "A cryptographically sound password generator with entropy scoring and custom policy rules.",
+      "language": "en",
+      "_academic": {
+        "type": "project"
+      }
+    },
+    {
+      "id": "https://indrajithbandara.github.io/#project-privacy-lock-app",
+      "url": "https://github.com/indrajithbandara/Privacy-Lock-App",
+      "title": "Privacy Lock App",
+      "date_published": "2026-07-03T00:00:00Z",
+      "authors": [
+        {
+          "name": "Indrajith Bandara"
+        }
+      ],
+      "tags": [
+        "projects",
+        "technology"
+      ],
+      "summary": "A modern Android privacy app built with Kotlin & Jetpack Compose — secure app locking, biometric authentication, and a premium UX. Pinned on GitHub.",
+      "language": "en",
+      "_academic": {
+        "type": "project"
+      }
+    },
+    {
+      "id": "https://indrajithbandara.github.io/#project-qr-generator",
+      "url": "https://indrajithbandara.github.io/#projects",
+      "title": "QR Generator",
+      "date_published": "2026-07-03T00:00:00Z",
+      "authors": [
+        {
+          "name": "Indrajith Bandara"
+        }
+      ],
+      "tags": [
+        "projects",
+        "technology"
+      ],
+      "summary": "A fast, dependency-light QR code generator supporting custom colors, logos, and batch export.",
+      "language": "en",
+      "_academic": {
+        "type": "project"
+      }
+    }
+  ]
+}

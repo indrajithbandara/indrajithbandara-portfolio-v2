@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Indrajith Bandara — Technology</title>
+    <link>https://indrajithbandara.github.io/</link>
+    <description>technology updates from Indrajith Bandara.</description>
+    <language>en</language>
+    <lastBuildDate>Fri, 03 Jul 2026 00:00:00 GMT</lastBuildDate>
+    <atom:link href="https://indrajithbandara.github.io/feeds/technology.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cybersecurity Dashboard</title>
+      <link>https://indrajithbandara.github.io/#projects</link>
+      <guid isPermaLink="false">https://indrajithbandara.github.io/#project-cybersecurity-dashboard</guid>
+      <pubDate>Fri, 03 Jul 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Indrajith Bandara</dc:creator>
+      <category>projects</category>
+      <category>technology</category>
+      <description>A real-time dashboard visualising network threats, login anomalies, and system health metrics.</description>
+      <dc:type>project</dc:type>
+    </item>
+    <item>
+      <title>GitHub Portfolio</title>
+      <link>https://indrajithbandara.github.io/#projects</link>
+      <guid isPermaLink="false">https://indrajithbandara.github.io/#project-github-portfolio</guid>
+      <pubDate>Fri, 03 Jul 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Indrajith Bandara</dc:creator>
+      <category>projects</category>
+      <category>technology</category>
+      <description>This very site — a hand-built, framework-free portfolio focused on performance and accessibility.</description>
+      <dc:type>project</dc:type>
+    </item>
+    <item>
+      <title>Linux Utilities</title>
+      <link>https://indrajithbandara.github.io/#projects</link>
+      <guid isPermaLink="false">https://indrajithbandara.github.io/#project-linux-utilities</guid>
+      <pubDate>Fri, 03 Jul 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Indrajith Bandara</dc:creator>
+      <category>projects</category>
+      <category>technology</category>
+      <description>A collection of shell scripts for system hardening, log auditing, and routine sysadmin tasks.</description>
+      <dc:type>project</dc:type>
+    </item>
+    <item>
+      <title>Network Tools</title>
+      <link>https://indrajithbandara.github.io/#projects</link>
+      <guid isPermaLink="false">https://indrajithbandara.github.io/#project-network-tools</guid>
+      <pubDate>Fri, 03 Jul 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Indrajith Bandara</dc:creator>
+      <category>projects</category>
+      <category>technology</category>
+      <description>A CLI toolkit bundling ping sweeps, port scans, and subnet calculators for everyday network admin.</description>
+      <dc:type>project</dc:type>
+    </item>
+    <item>
+      <title>Origo Mail</title>
+      <link>https://indrajithbandara.github.io/#projects</link>
+      <guid isPermaLink="false">https://indrajithbandara.github.io/#project-origo-mail</guid>
+      <pubDate>Fri, 03 Jul 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Indrajith Bandara</dc:creator>
+      <category>projects</category>
+      <category>technology</category>
+      <description>A lightweight, privacy-first webmail client built with a focus on clean UX and minimal data retention.</description>
+      <dc:type>project</dc:type>
+    </item>
+    <item>
+      <title>Password Generator</title>
+      <link>https://indrajithbandara.github.io/#projects</link>
+      <guid isPermaLink="false">https://indrajithbandara.github.io/#project-password-generator</guid>
+      <pubDate>Fri, 03 Jul 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Indrajith Bandara</dc:creator>
+      <category>projects</category>
+      <category>technology</category>
+      <description>A cryptographically sound password generator with entropy scoring and custom policy rules.</description>
+      <dc:type>project</dc:type>
+    </item>
+    <item>
+      <title>Privacy Lock App</title>
+      <link>https://github.com/indrajithbandara/Privacy-Lock-App</link>
+      <guid isPermaLink="false">https://indrajithbandara.github.io/#project-privacy-lock-app</guid>
+      <pubDate>Fri, 03 Jul 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Indrajith Bandara</dc:creator>
+      <category>projects</category>
+      <category>technology</category>
+      <description>A modern Android privacy app built with Kotlin &amp; Jetpack Compose — secure app locking, biometric authentication, and a premium UX. Pinned on GitHub.</description>
+      <dc:type>project</dc:type>
+    </item>
+    <item>
+      <title>QR Generator</title>
+      <link>https://indrajithbandara.github.io/#projects</link>
+      <guid isPermaLink="false">https://indrajithbandara.github.io/#project-qr-generator</guid>
+      <pubDate>Fri, 03 Jul 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Indrajith Bandara</dc:creator>
+      <category>projects</category>
+      <category>technology</category>
+      <description>A fast, dependency-light QR code generator supporting custom colors, logos, and batch export.</description>
+      <dc:type>project</dc:type>
+    </item>
+  </channel>
+</rss>
