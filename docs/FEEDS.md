@@ -166,3 +166,18 @@ already present in the repository.
 - Keep entry ids stable forever; mark corrections with `dateModified`.
 - When a new content type goes live on the site (blog, research, books…),
   add its entries with real metadata and the corresponding feed appears.
+
+## CI workflow files (manual step)
+
+The automation that prepared this change could not write under
+`.github/workflows/` (the GitHub App lacks the workflows permission), so the
+two workflow files are included as copies in `docs/ci/`:
+
+- `docs/ci/feeds.yml` → copy to `.github/workflows/feeds.yml` (new PR/push
+  feed-validation workflow).
+- `docs/ci/deploy.yml` → replace `.github/workflows/deploy.yml` (same
+  deployment, plus feed unit tests; the build step already regenerates and
+  validates feeds, so deployment fails on malformed mandatory feeds even
+  before this file is copied).
+
+Copy them in the GitHub web UI or a local clone, then delete `docs/ci/`.
